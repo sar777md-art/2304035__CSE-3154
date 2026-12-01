@@ -3,45 +3,222 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects | Md Sarwar</title>
+    <title>CircuitNest | Product Catalogue</title>
 </head>
 <body>
 
-    <p>
-        <a href="index.html">Home</a> |
-        <strong>Projects</strong> |
-        <a href="contact.html">Contact</a>
-    </p>
+    <header>
+        <h1>CircuitNest</h1>
+        <p><em>Electronic components for students and makers in Rajshahi</em></p>
+    </header>
 
-    <h1>My Projects</h1>
+    <nav>
+        <h2 id="toc">Table of Contents</h2>
 
-    <h2>Gesture Based Message Conveying System for Disabled People</h2>
-
-    <img src="images/gesture-glove.jpg"
-         alt="Glove with flex sensors, Arduino, LCD and Bluetooth module"
-         width="300">
-
-    <p>
-        A glove with three flex sensors for people who have difficulty speaking.
-        Bending a finger selects a message: Water, Help or Food.
-        The Arduino Uno shows the message on a 16x2 I2C LCD,
-        turns on a blue, green or red LED, and sends the text
-        to a mobile phone through an HC-05 Bluetooth module.
-    </p>
-
-    <h3>Technologies used</h3>
-
-    <ul>
-        <li>Arduino Uno</li>
-        <li>Flex sensors with voltage dividers</li>
-        <li>16x2 I2C LCD</li>
-        <li>HC-05 Bluetooth module</li>
-        <li>Arduino C/C++</li>
-    </ul>
+        <ol>
+            <li><a href="#product-1">Arduino Uno R3</a></li>
+            <li><a href="#product-2">Flex Sensor 2.2 inch</a></li>
+            <li><a href="#product-3">HC-05 Bluetooth Module</a></li>
+            <li><a href="#product-4">16x2 I2C LCD Display</a></li>
+            <li><a href="#how-to-order">How to Order</a></li>
+        </ol>
+    </nav>
 
     <hr>
 
-    <p>&copy; 2026 Md Sarwar</p>
+    <main>
+
+        <!-- Product 1 -->
+
+        <h2 id="product-1">1. Arduino Uno R3</h2>
+
+        <img src="images/arduino-uno.png" alt="Arduino Uno R3 board" width="300" height="200">
+
+        <p>Price: <del>&#2547;1100</del> <strong>&#2547;950</strong></p>
+
+        <h3>Specifications</h3>
+
+        <dl>
+            <dt>Microcontroller</dt>
+            <dd>ATmega328P, 16 MHz</dd>
+
+            <dt>Operating voltage</dt>
+            <dd>5 V logic, V<sub>in</sub> 7&ndash;12 V</dd>
+
+            <dt>Digital pins</dt>
+            <dd>14 (6 can give PWM output)</dd>
+
+            <dt>Board size</dt>
+            <dd>about 6.9 &times; 5.3 cm, area approx. 36.6 cm<sup>2</sup></dd>
+        </dl>
+
+        <h3>Key Features</h3>
+
+        <ul>
+            <li>Easy for beginners to learn</li>
+            <li>Connections available:
+                <ul>
+                    <li>6 &times; analog input pins</li>
+                    <li>1 &times; USB Type-B port</li>
+                    <li>1 &times; power jack</li>
+                </ul>
+            </li>
+        </ul>
+
+        <p><a href="#toc">Back to top</a></p>
+
+        <hr>
+
+        <!-- Product 2 -->
+
+        <h2 id="product-2">2. Flex Sensor 2.2 inch</h2>
+
+        <img src="images/flex-sensor.png" alt="2.2 inch flex sensor strip" width="300" height="200">
+
+        <p>Price: <del>&#2547;520</del> <strong>&#2547;450</strong></p>
+
+        <h3>Specifications</h3>
+
+        <dl>
+            <dt>Type</dt>
+            <dd>Variable resistor that changes when bent</dd>
+
+            <dt>Output</dt>
+            <dd>Used with a fixed resistor as a voltage divider</dd>
+
+            <dt>Size</dt>
+            <dd>2.2 inch long strip</dd>
+        </dl>
+
+        <h3>Key Features</h3>
+
+        <ul>
+            <li>Reads bending as a changing resistance</li>
+            <li>Common uses:
+                <ul>
+                    <li>Gesture gloves</li>
+                    <li>Robot joint feedback</li>
+                </ul>
+            </li>
+        </ul>
+
+        <p><a href="#toc">Back to top</a></p>
+
+        <hr>
+
+        <!-- Product 3 -->
+
+        <h2 id="product-3">3. HC-05 Bluetooth Module</h2>
+
+        <img src="images/hc05.png" alt="HC-05 Bluetooth serial module" width="300" height="200">
+
+        <p>Price: <del>&#2547;550</del> <strong>&#2547;480</strong></p>
+
+        <h3>Specifications</h3>
+
+        <dl>
+            <dt>Interface</dt>
+            <dd>UART (TXD and RXD)</dd>
+
+            <dt>Logic level</dt>
+            <dd>3.3 V on the serial pins</dd>
+
+            <dt>Role</dt>
+            <dd>Bluetooth serial link to a mobile phone</dd>
+        </dl>
+
+        <h3>Key Features</h3>
+
+        <ul>
+            <li>Works with Arduino through SoftwareSerial</li>
+            <li>Good for:
+                <ul>
+                    <li>Sending text to a phone</li>
+                    <li>Wireless serial monitor</li>
+                </ul>
+            </li>
+        </ul>
+
+        <p><a href="#toc">Back to top</a></p>
+
+        <hr>
+
+        <!-- Product 4 -->
+
+        <h2 id="product-4">4. 16x2 I2C LCD Display</h2>
+
+        <img src="images/lcd.png" alt="16x2 character LCD with I2C module" width="300" height="200">
+
+        <p>Price: <del>&#2547;380</del> <strong>&#2547;320</strong></p>
+
+        <h3>Specifications</h3>
+
+        <dl>
+            <dt>Display</dt>
+            <dd>16 characters &times; 2 lines</dd>
+
+            <dt>Interface</dt>
+            <dd>I2C (SDA and SCL)</dd>
+
+            <dt>Supply voltage</dt>
+            <dd>5 V</dd>
+        </dl>
+
+        <h3>Key Features</h3>
+
+        <ul>
+            <li>Needs only four wires to connect</li>
+            <li>Common uses:
+                <ul>
+                    <li>Showing messages</li>
+                    <li>Showing sensor readings</li>
+                </ul>
+            </li>
+        </ul>
+
+        <p><a href="#toc">Back to top</a></p>
+
+        <hr>
+
+        <!-- How to Order -->
+
+        <h2 id="how-to-order">How to Order</h2>
+
+        <p>Follow these steps to buy any item from CircuitNest:</p>
+
+        <ol>
+            <li>Choose your item from the catalogue.</li>
+
+            <li>Send your order in one of these ways:
+                <ol type="a">
+                    <li>Call or message our shop number.</li>
+                    <li>Send an email with your name and address.</li>
+                    <li>Visit our shop in person.</li>
+                </ol>
+            </li>
+
+            <li>Pay by cash, bKash or Nagad.</li>
+            <li>Receive your item with a receipt.</li>
+        </ol>
+
+        <p><a href="#toc">Back to top</a></p>
+
+    </main>
+
+    <hr>
+
+    <footer>
+
+        <p><strong>CircuitNest Shop:</strong> Shop No. 00, Sample Market, Rajshahi, Bangladesh</p>
+
+        <p>
+            Phone: <a href="tel:+8800000000000">+880 0000-000000</a> |
+            Email: <a href="mailto:shop@example.com">shop@example.com</a>
+        </p>
+
+        <p>&copy; 2026 CircuitNest. Sample shop for lab work.</p>
+
+    </footer>
 
 </body>
 </html>
