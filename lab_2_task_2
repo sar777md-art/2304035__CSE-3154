@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Md Sarwar</title>
+</head>
+<body>
+
+    <p>
+        <strong>Home</strong> |
+        <a href="projects.html">Projects</a> |
+        <a href="contact.html">Contact</a>
+    </p>
+
+    <h1>Md Sarwar</h1>
+
+    <p><em>ETE student at RUET | Embedded Systems and Assistive Technology</em></p>
+
+    <img src="images/sarwar-profile.jpg" alt="Portrait of Md Sarwar" width="200">
+
+    <p>
+        Welcome to my portfolio. I build small sensor-based devices,
+        and I enjoy learning how each part of a circuit works with the others.
+    </p>
+
+    <h2>Skills</h2>
+
+    <ul>
+        <li>Programming
+            <ul>
+                <li>Arduino C/C++</li>
+                <li>HTML5</li>
+            </ul>
+        </li>
+
+        <li>Hardware
+            <ul>
+                <li>Arduino Uno</li>
+                <li>Flex sensors</li>
+                <li>HC-05 Bluetooth module</li>
+                <li>I2C LCD</li>
+            </ul>
+        </li>
+    </ul>
+
+    <hr>
+
+    <p>&copy; 2026 Md Sarwar</p>
+
+</body>
+</html>
