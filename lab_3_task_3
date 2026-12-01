@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Md Sarwar</title>
+</head>
+<body>
+
+    <p>
+        <a href="index.html">Home</a> |
+        <strong>Projects</strong> |
+        <a href="contact.html">Contact</a>
+    </p>
+
+    <h1>My Projects</h1>
+
+    <h2>Gesture Based Message Conveying System for Disabled People</h2>
+
+    <img src="images/gesture-glove.jpg"
+         alt="Glove with flex sensors, Arduino, LCD and Bluetooth module"
+         width="300">
+
+    <p>
+        A glove with three flex sensors for people who have difficulty speaking.
+        Bending a finger selects a message: Water, Help or Food.
+        The Arduino Uno shows the message on a 16x2 I2C LCD,
+        turns on a blue, green or red LED, and sends the text
+        to a mobile phone through an HC-05 Bluetooth module.
+    </p>
+
+    <h3>Technologies used</h3>
+
+    <ul>
+        <li>Arduino Uno</li>
+        <li>Flex sensors with voltage dividers</li>
+        <li>16x2 I2C LCD</li>
+        <li>HC-05 Bluetooth module</li>
+        <li>Arduino C/C++</li>
+    </ul>
+
+    <hr>
+
+    <p>&copy; 2026 Md Sarwar</p>
+
+</body>
+</html>
