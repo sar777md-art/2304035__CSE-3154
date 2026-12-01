@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Course Registration - 23 Series (ETE, RUET)</title>
+</head>
+<body>
+
+    <center>
+        <h2>Rajshahi University of Engineering &amp; Technology (RUET)</h2>
+        <h3>Department of Electronics &amp; Telecommunication Engineering</h3>
+        <h4>Course Registration Form — 3rd Year Odd Semester (23 Series)</h4>
+    </center>
+
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend><b>Student Information</b></legend>
+            <table border="0" cellpadding="5">
+                <tr><td>Student Name:</td><td><input type="text" name="sname" size="30" required></td></tr>
+                <tr><td>Roll No:</td><td><input type="text" name="roll" size="30" required></td></tr>
+                <tr><td>Registration No:</td><td><input type="text" name="reg" size="30" required></td></tr>
+                <tr><td>Email:</td><td><input type="email" name="email" size="30" required></td></tr>
+                <tr>
+                    <td>Academic Session:</td>
+                    <td>
+                        <select name="session">
+                            <option value="2023-2024" selected>2023-2024</option>
+                            <option value="2022-2023">2022-2023</option>
+                        </select>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><b>Course Selection</b></legend>
+            <table border="1" cellspacing="0" cellpadding="6" width="100%">
+                <tr align="center">
+                    <th>SL</th><th>Select</th><th>Course Code</th><th>Course Title</th><th>Credit</th>
+                </tr>
+                <tr align="center"><td>1</td><td><input type="checkbox" name="courses" value="ETE 3111"></td><td>ETE 3111</td><td align="left">Digital Communication</td><td>3.00</td></tr>
+                <tr align="center"><td>2</td><td><input type="checkbox" name="courses" value="ETE 3112"></td><td>ETE 3112</td><td align="left">Sessional Based on ETE 3111</td><td>0.75</td></tr>
+                <tr align="center"><td>3</td><td><input type="checkbox" name="courses" value="ETE 3113"></td><td>ETE 3113</td><td align="left">Microwave Engineering</td><td>3.00</td></tr>
+                <tr align="center"><td>4</td><td><input type="checkbox" name="courses" value="ETE 3114"></td><td>ETE 3114</td><td align="left">Sessional Based on ETE 3113</td><td>0.75</td></tr>
+                <tr align="center"><td>5</td><td><input type="checkbox" name="courses" value="ETE 3115"></td><td>ETE 3115</td><td align="left">Numerical Methods in Engineering</td><td>3.00</td></tr>
+                <tr align="center"><td>6</td><td><input type="checkbox" name="courses" value="ETE 3116"></td><td>ETE 3116</td><td align="left">Sessional Based on ETE 3115</td><td>0.75</td></tr>
+                <tr align="center"><td>7</td><td><input type="checkbox" name="courses" value="ETE 3117"></td><td>ETE 3117</td><td align="left">Control System</td><td>3.00</td></tr>
+                <tr align="center"><td>8</td><td><input type="checkbox" name="courses" value="ETE 3118"></td><td>ETE 3118</td><td align="left">Sessional Based on ETE 3117</td><td>0.75</td></tr>
+                <tr align="center"><td>9</td><td><input type="checkbox" name="courses" value="EEE 3153"></td><td>EEE 3153</td><td align="left">Power System</td><td>3.00</td></tr>
+                <tr align="center"><td>10</td><td><input type="checkbox" name="courses" value="EEE 3154"></td><td>EEE 3154</td><td align="left">Sessional Based on EEE 3153</td><td>0.75</td></tr>
+                <tr align="center"><td>11</td><td><input type="checkbox" name="courses" value="CSE 3154"></td><td>CSE 3154</td><td align="left">Web Programming</td><td>1.50</td></tr>
+                <tr align="center"><td colspan="4" align="right"><b>Total Credits:</b></td><td><b>20.25</b></td></tr>
+            </table>
+        </fieldset>
+
+        <br>
+
+        <center>
+            <input type="submit" value="Register Courses">
+            <input type="reset" value="Clear Form">
+            <br><br>
+            <a href="index.html">&larr; Back to Home</a>
+        </center>
+
+    </form>
+
+</body>
+</html>
