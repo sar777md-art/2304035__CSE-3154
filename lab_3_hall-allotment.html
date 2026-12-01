@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hall Allotment Form - RUET</title>
+</head>
+<body>
+
+    <center>
+        <h2>Rajshahi University of Engineering &amp; Technology (RUET)</h2>
+        <h3>Student Hall Allotment Application Form</h3>
+    </center>
+
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend><b>Personal &amp; Academic Information</b></legend>
+            <table border="0" cellpadding="6">
+                <tr><td>Full Name:</td><td><input type="text" name="name" size="35" required></td></tr>
+                <tr><td>Roll No:</td><td><input type="text" name="roll" size="35" required></td></tr>
+                <tr><td>Registration No:</td><td><input type="text" name="reg" size="35" required></td></tr>
+                <tr>
+                    <td>Department:</td>
+                    <td>
+                        <select name="dept" required>
+                            <option value="">-- Select Department --</option>
+                            <option value="ETE">ETE - Electronics &amp; Telecommunication Engineering</option>
+                            <option value="CSE">CSE - Computer Science &amp; Engineering</option>
+                            <option value="EEE">EEE - Electrical &amp; Electronic Engineering</option>
+                            <option value="ECE">ECE - Electrical &amp; Computer Engineering</option>
+                            <option value="CE">CE - Civil Engineering</option>
+                            <option value="ME">ME - Mechanical Engineering</option>
+                            <option value="IPE">IPE - Industrial &amp; Production Engineering</option>
+                            <option value="MTE">MTE - Mechatronics Engineering</option>
+                            <option value="GCE">GCE - Glass &amp; Ceramic Engineering</option>
+                            <option value="CFPE">CFPE - Chemical &amp; Food Process Engineering</option>
+                            <option value="MSE">MSE - Materials Science &amp; Engineering</option>
+                            <option value="URP">URP - Urban &amp; Regional Planning</option>
+                            <option value="BECM">BECM - Building Engineering &amp; Construction Management</option>
+                            <option value="ARCH">Architecture</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Series:</td>
+                    <td>
+                        <select name="series" required>
+                            <option value="">-- Select Series --</option>
+                            <option value="21">21 Series</option>
+                            <option value="22">22 Series</option>
+                            <option value="23">23 Series</option>
+                            <option value="24">24 Series</option>
+                            <option value="25">25 Series</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Gender:</td>
+                    <td>
+                        <input type="radio" name="gender" value="Male" required> Male
+                        &nbsp;&nbsp;
+                        <input type="radio" name="gender" value="Female"> Female
+                    </td>
+                </tr>
+                <tr>
+                    <td>Blood Group:</td>
+                    <td>
+                        <select name="blood">
+                            <option value="">-- Select --</option>
+                            <option value="A+">A+</option>
+                            <option value="A-">A-</option>
+                            <option value="B+">B+</option>
+                            <option value="B-">B-</option>
+                            <option value="AB+">AB+</option>
+                            <option value="AB-">AB-</option>
+                            <option value="O+">O+</option>
+                            <option value="O-">O-</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr><td>Student Phone:</td><td><input type="tel" name="phone" size="35" required></td></tr>
+                <tr><td>Email:</td><td><input type="email" name="email" size="35" required></td></tr>
+            </table>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><b>Address &amp; Guardian Details</b></legend>
+            <table border="0" cellpadding="6">
+                <tr><td>Permanent Address:</td><td><textarea name="perm_addr" rows="3" cols="35" required></textarea></td></tr>
+                <tr><td>Current Address:</td><td><textarea name="curr_addr" rows="3" cols="35" required></textarea></td></tr>
+                <tr><td>Guardian's Name:</td><td><input type="text" name="guardian" size="35" required></td></tr>
+                <tr><td>Guardian's Phone:</td><td><input type="tel" name="g_phone" size="35" required></td></tr>
+            </table>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><b>Hall Selection</b></legend>
+            <table border="0" cellpadding="6">
+                <tr>
+                    <td>Preferred Hall:</td>
+                    <td>
+                        <select name="hall" required>
+                            <option value="">-- Select Hall --</option>
+                            <optgroup label="Boys' Halls (Hall 1 - Hall 6)">
+                                <option value="Hall 1">Hall 1 (Boys)</option>
+                                <option value="Hall 2">Hall 2 (Boys)</option>
+                                <option value="Hall 3">Hall 3 (Boys)</option>
+                                <option value="Hall 4">Hall 4 (Boys)</option>
+                                <option value="Hall 5">Hall 5 (Boys)</option>
+                                <option value="Hall 6">Hall 6 (Boys)</option>
+                            </optgroup>
+                            <optgroup label="Female Halls (Hall 7 - Hall 8)">
+                                <option value="Hall 7">Hall 7 (Female)</option>
+                                <option value="Hall 8">Hall 8 (Female)</option>
+                            </optgroup>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Seat Type:</td>
+                    <td>
+                        <input type="radio" name="seat_type" value="Resident" required> Resident (Seat Required)
+                        &nbsp;&nbsp;
+                        <input type="radio" name="seat_type" value="Attached"> Attached Only
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <input type="checkbox" name="declare" required>
+                        I declare that the information provided above is true and I will abide by all hall rules.
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <br>
+
+        <center>
+            <input type="submit" value="Submit Application">
+            <input type="reset" value="Reset Form">
+            <br><br>
+            <a href="index.html">&larr; Back to Home</a>
+        </center>
+
+    </form>
+
+</body>
+</html>
